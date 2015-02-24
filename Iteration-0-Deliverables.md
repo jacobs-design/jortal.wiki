@@ -6,3 +6,4 @@
 ![](https://github.com/jschou/jortal/blob/master/mockups/JortalLoFi_Page_5.png)
 
 # First user stories
+See https://github.com/jschou/jortal/tree/master/features
